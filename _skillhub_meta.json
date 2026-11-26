@@ -1,0 +1,10 @@
+{
+  "name": "六级高频核心词工具维护",
+  "installedAt": 1794802000000,
+  "source": "local",
+  "version": "0.1.0",
+  "skillId": "",
+  "pay_mode": 0,
+  "description_zh": "维护「六级高频核心词」单文件背词/查词工具（PWA）的技能。涵盖词表数据、学习计划、美英发音、词族/短语/搭配/词组、同义替换思维导图、跨设备云端同步、PWA 发布全流程。改这个工具前必须先加载本技能，读取项目契约与踩坑记录，避免重复犯错。触发词：六级、核心词、背单词、词表、六级高频、同义替换、高级搭配、作文短语、单词计划、发布上线。",
+  "description_en": "Maintenance skill for the CET-6 Core Vocabulary tool (single-file PWA). Covers wordlist data, study plan, US/UK pronunciation, word families/phrases/collocations/noun phrases, synonym-replacement mindmap, cross-device cloud sync, and PWA publishing. Load before any change to avoid repeating known pitfalls."
+}

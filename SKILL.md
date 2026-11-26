@@ -1,6 +1,6 @@
 ---
 name: cet6-vocab-tool
-version: 0.1.0
+version: 0.1.1
 display_name: 六级高频核心词工具维护
 display_name_en: CET-6 Core Vocabulary Tool Maintenance
 description: 维护「六级高频核心词」单文件背词/查词工具（PWA）的技能。覆盖词表数据、计划、发音、词族/短语/搭配/词组、同义替换导图、跨设备云同步、PWA 发布全链路。改这个工具前必须先加载本技能，读取项目契约与踩坑记录，避免重复犯错（如：sharecode 鉴权、|0 位运算截断、有道 dictvoice ≤5 词、headless 深色偏好、事件委托 t.id 失效等）。触发词：六级、核心词、背单词、词表、六级高频、cet6、同义替换、高级搭配、作文短语、单词计划、发布上线。
@@ -70,5 +70,17 @@ agent_created: true
 
 ## 六、参考文件
 
-- `references/project-contract.md`：项目契约精简版（就是上面的总结 md 索引 + 关键常量/函数名，方便快速查）。
+- `references/project-contract.md`：项目契约精简版（路径/常量/键名/函数速查）。
+- `references/version-workflow.md`：**发版流程**（改完跑 `scripts/push_version.py` 即自动推进版本号 + 上传 + 打 tag）。
 - 测试样例见 `.dbg/cet6-tests/_t16.cjs`（最新，覆盖八项改动的断言写法）。
+
+## 七、版本与仓库
+
+- 仓库：`https://github.com/absorbed243/cet6-vocab-tool`（每个版本一个 commit + 一个 tag）。
+- 本地 skill 目录始终是最新版，更新即覆盖；历史版本靠仓库的 commit / tag 追溯。
+- 发版命令：
+  ```bash
+  python scripts/push_version.py --version 0.1.2 --msg "标题" --note "改了什么"
+  ```
+- 注意：本机 `git push` 到 github.com 不通（TLS 中断 + ghproxy 重写），脚本走 `api.github.com` 的 Git Data API，不要改回 push。
+

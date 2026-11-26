@@ -2,6 +2,10 @@
 
 > 当前最新版本见 SKILL.md frontmatter 的 `version` 字段。每次更新覆盖本地 skill 目录，并在本仓库以 git commit + tag 保留历史。
 
+## v0.1.1（2026-11-26）
+
+新增 scripts/push_version.py（自动推进版本号 + 上传 + 打 tag）；新增 references/version-workflow.md；SKILL.md 补第七节「版本与仓库」。
+
 ## v0.1.0（2026-11-26）— 首个雏形
 
 - 建立 skill 骨架：`SKILL.md`（frontmatter + 六步改动流程 + 内容守恒铁律 + 必防坑速查表）+ `_skillhub_meta.json` + `references/project-contract.md`。

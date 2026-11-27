@@ -1,6 +1,6 @@
 ---
 name: cet6-vocab-tool
-version: 0.1.1
+version: 0.2.0
 display_name: 六级高频核心词工具维护
 display_name_en: CET-6 Core Vocabulary Tool Maintenance
 description: 维护「六级高频核心词」单文件背词/查词工具（PWA）的技能。覆盖词表数据、计划、发音、词族/短语/搭配/词组、同义替换导图、跨设备云同步、PWA 发布全链路。改这个工具前必须先加载本技能，读取项目契约与踩坑记录，避免重复犯错（如：sharecode 鉴权、|0 位运算截断、有道 dictvoice ≤5 词、headless 深色偏好、事件委托 t.id 失效等）。触发词：六级、核心词、背单词、词表、六级高频、cet6、同义替换、高级搭配、作文短语、单词计划、发布上线。
